@@ -1,4 +1,5 @@
 ﻿using LibraryApp.Models;
+using LibraryApp.Services;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -11,11 +12,16 @@ namespace LibraryApp
     {
         static void Main(string[] args)
         {
-            var book = new Book("1984", "Оруэлл", 1949, 328);
-            IBorrowable borrowable = book;
-            borrowable.Borrow("Анна");
-            borrowable.Borrow("Иван");
-            borrowable.Return();
+            var library = new Library();
+            library.AddItem(new Book("1984", "Оруэлл", 1949, 328));
+            library.AddItem(new Book("Гарри Поттер", "Роулинг", 1997, 400));
+            library.AddItem(new Magazine("Science", "Редколлегия", 2023, 5));
+            Console.WriteLine("=== Все издания ===");
+            library.GetAllItems().ForEach(item => item.DisplayInfo());
+            Console.WriteLine("\n=== Книги Роулинг ===");
+            library.GetBooksByAuthor("Роулинг").ForEach(b => b.DisplayInfo());
+            Console.WriteLine("\n=== Современные книги (после 2000) ===");
+            library.GetModernBookTitles().ForEach(Console.WriteLine);
         }
     }
 }

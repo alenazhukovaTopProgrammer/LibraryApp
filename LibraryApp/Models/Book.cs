@@ -17,7 +17,7 @@ namespace LibraryApp.Models
         }
         public override void DisplayInfo()
         {
-            Console.WriteLine($"Книга: {Title} / {Author} ({Year}) —{ Pages}стр.");
+            Console.WriteLine($"Книга: {Title}, Автор: {Author}, Год: {Year} —{ Pages}стр.");
         }
         public void Borrow(string borrowerName)
         {
