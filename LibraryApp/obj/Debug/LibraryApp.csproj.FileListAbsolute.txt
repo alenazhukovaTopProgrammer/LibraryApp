@@ -1,0 +1,7 @@
+C:\Users\huawei\source\repos\LibraryApp\LibraryApp\bin\Debug\LibraryApp.exe.config
+C:\Users\huawei\source\repos\LibraryApp\LibraryApp\bin\Debug\LibraryApp.exe
+C:\Users\huawei\source\repos\LibraryApp\LibraryApp\bin\Debug\LibraryApp.pdb
+C:\Users\huawei\source\repos\LibraryApp\LibraryApp\obj\Debug\LibraryApp.csproj.AssemblyReference.cache
+C:\Users\huawei\source\repos\LibraryApp\LibraryApp\obj\Debug\LibraryApp.csproj.CoreCompileInputs.cache
+C:\Users\huawei\source\repos\LibraryApp\LibraryApp\obj\Debug\LibraryApp.exe
+C:\Users\huawei\source\repos\LibraryApp\LibraryApp\obj\Debug\LibraryApp.pdb
